@@ -1,0 +1,150 @@
+* { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Segoe UI', Arial, sans-serif; }
+
+body {
+    background: #f4f6f9;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 30px 0;
+}
+
+.signup-card {
+    width: 400px;
+    max-width: 92%;
+    background: #fff;
+    border-radius: 14px;
+    padding: 40px 35px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+    text-align: center;
+}
+
+.signup-card h1 {
+    font-size: 24px;
+    color: #222;
+    margin-bottom: 8px;
+}
+
+.subtitle {
+    font-size: 14px;
+    color: #8a8f98;
+    margin-bottom: 25px;
+}
+
+.btn-social {
+    width: 100%;
+    border: none;
+    padding: 13px 16px;
+    border-radius: 8px;
+    color: #fff;
+    font-size: 15px;
+    font-weight: 500;
+    margin-bottom: 12px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+
+.btn-google {
+    background: #ee4d3f;
+}
+.btn-google:hover {
+    background: #d63d30;
+}
+
+.btn-facebook {
+    background: #3b5998;
+}
+.btn-facebook:hover {
+    background: #324b80;
+}
+
+.divider {
+    display: flex;
+    align-items: center;
+    text-align: center;
+    color: #b0b4bb;
+    font-size: 13px;
+    margin: 20px 0;
+}
+
+.divider::before,
+.divider::after {
+    content: "";
+    flex: 1;
+    border-bottom: 1px solid #e4e7ec;
+}
+
+.divider span {
+    padding: 0 12px;
+}
+
+.input-group {
+    display: flex;
+    align-items: center;
+    border: 1px solid #e4e7ec;
+    border-radius: 8px;
+    margin-bottom: 14px;
+    overflow: hidden;
+    background: #fff;
+}
+
+.input-icon {
+    width: 42px;
+    height: 46px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #f3f4f6;
+    color: #6b7280;
+    font-size: 14px;
+    border-right: 1px solid #e4e7ec;
+}
+
+.input-group input {
+    flex: 1;
+    border: none;
+    outline: none;
+    padding: 13px 14px;
+    font-size: 14px;
+    background: transparent;
+}
+
+.input-group:focus-within {
+    border-color: #2f6fed;
+}
+
+.btn-primary {
+    width: 100%;
+    background: #2f6fed;
+    color: #fff;
+    border: none;
+    padding: 14px;
+    border-radius: 8px;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    margin-top: 8px;
+}
+
+.btn-primary:hover {
+    background: #2159c9;
+}
+
+.login-link {
+    margin-top: 18px;
+    font-size: 14px;
+    color: #444;
+}
+
+.login-link a {
+    color: #2f6fed;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.login-link a:hover {
+    text-decoration: underline;
+}
